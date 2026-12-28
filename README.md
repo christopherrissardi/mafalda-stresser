@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🙎‍♀️ Mafalda Stresser
+# Mafalda Stresser
 
 **Archived Python network load-testing study project developed strictly for educational analysis in controlled environments.**
 
